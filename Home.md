@@ -5,5 +5,5 @@ roby (ROBustness analYzer) is a Python tool to perform robustness evaluation of 
 ## Wiki sections
 * [How to use roby](https://github.com/fmselab/roby/wiki/How-to-use-roby)
 * [Tutorials and application scenarios](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios)
-* [How to extend roby]
+* [How to extend roby](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios#how-to-extend-roby)
 * Examples of use

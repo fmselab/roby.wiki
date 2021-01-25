@@ -1,4 +1,7 @@
-### Tutorial 1: Images classifier - Local execution
+This section presents some application scenarios and tutorials, showing the main functionalities of roby:
+
+
+## Tutorial 1: Images classifier - Local execution
 
 In this tutorial, the robustness of a CNN images classifier is analyzed. The execution of all the code is performed locally.
 
@@ -81,7 +84,7 @@ In this tutorial, the robustness of a CNN images classifier is analyzed. The exe
 
   ![Accuracy variation when Gaussian Noise is applied](https://github.com/fmselab/roby/blob/main/docs/images/robustness.jpg?raw=true "Accuracy variation when Gaussian Noise is applied")
 
-### Tutorial 2: Images classifier - Cloud execution
+## Tutorial 2: Images classifier - Cloud execution
 
 This tutorial analyzes the same case study described in the previous tutorial but the execution is performed online on [Google Colab](https://colab.research.google.com/). The files used for robustness analysis (model file, dataset, ...) must be stored on Google Drive.
 
@@ -164,7 +167,7 @@ This tutorial analyzes the same case study described in the previous tutorial bu
   display_robustness_results(results)
   ```
 
-### Tutorial 3: Defining customized alterations
+## Tutorial 3: Defining customized alterations
 
 If users want to classify data that are not images, or if they want to introduce new kinds of alterations, it is possible to define a customized one. This tutorial will analyze the definition of a new alteration, for audio files, that adds _Gaussian Audio Noise_ to an audio file.
 
@@ -200,7 +203,7 @@ If users want to classify data that are not images, or if they want to introduce
       return apply_alteration_data(file, alteration_level)
   ```
 
-### Tutorial 4: Sounds classifier
+## Tutorial 4: Sounds classifier
 
 Tutorial 1 and Tutorial 2 were about images classifiers. However, roby is applicable to all the classifiers receiving `np.ndarray` as input type. For example, in this tutorial, the use of roby in the case of a sound classifier is presented.
 
@@ -270,7 +273,7 @@ Tutorial 1 and Tutorial 2 were about images classifiers. However, roby is applic
 
   ![Accuracy variation when Audio Noise is applied](https://github.com/fmselab/roby/blob/main/docs/images/robustnessAudio.jpg?raw=true "Accuracy variation when Audio Noise is applied")
 
-### Tutorial 5: Alteration sequence
+## Tutorial 5: Alteration sequence
 In the previous tutorials, only a single alteration per time was applied to the pictures in the data set. However, in a real situation it is possible that a single alteration implies other alterations. _For example, when a picture is zoomed, it is also blurred._ Thus, in this tutorial the process to apply a sequence of alterations is explained.
 
 * Execute all the steps in **tutorial 1**
@@ -369,7 +372,7 @@ env = EnvironmentRTest.EnvironmentRTest(model, file_list, classes,
 ```
 When a function is not defined `None` is used as default value.
 
-### APIs documentation
+## APIs documentation
 
 A full documentation of the roby's APIs can be found at
 <https://fmselab.github.io/roby/apis/>

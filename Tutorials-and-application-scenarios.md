@@ -376,8 +376,3 @@ env = EnvironmentRTest.EnvironmentRTest(model, file_list, classes,
                                    labeler_f=labeler)
 ```
 When a function is not defined `None` is used as default value.
-
-## APIs documentation
-
-A full documentation of the roby's APIs can be found at
-<https://fmselab.github.io/roby/apis/>

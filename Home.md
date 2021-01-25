@@ -3,6 +3,6 @@
 roby (ROBustness analYzer) is a Python tool to perform robustness evaluation of neural network classifiers. Given a trained model, a classified dataset and the list of classes, alterations are applied and the robustness is computed based on the accuracy threshold defined.
 
 ## Wiki sections
-* How to use roby
+* [How to use roby](https://github.com/fmselab/roby/wiki/How-to-use-roby)
 * Tutorials and application scenarios
 * Examples of use

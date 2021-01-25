@@ -1,9 +1,9 @@
 This section presents some application scenarios and tutorials, showing the main functionalities of roby:
 * [Tutorial 1: Images classifier - Local execution](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios#tutorial-1-images-classifier---local-execution)
-* [Tutorial 2: Images classifier - Cloud execution]
-* [Tutorial 3: Defining customized alterations]
-* [Tutorial 4: Sounds classifier]
-* [Tutorial 5: Alteration sequence]
+* [Tutorial 2: Images classifier - Cloud execution](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios#tutorial-2-images-classifier---cloud-execution)
+* [Tutorial 3: Defining customized alterations](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios#tutorial-3-defining-customized-alterations)
+* [Tutorial 4: Sounds classifier](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios#tutorial-4-sounds-classifier)
+* [Tutorial 5: Alteration sequence](https://github.com/fmselab/roby/wiki/Tutorials-and-application-scenarios#tutorial-5-alteration-sequence)
 
 
 ## Tutorial 1: Images classifier - Local execution
